@@ -7,7 +7,7 @@ source_id	cadence	storage	snapshot_every	head_new	head_all	recheck_days	date_reg
 cdr_sic_G02202_V6	weekly	auto		yes		0	_([0-9]{8})_	5			final CDR; NRT is a separate source
 noaa_oisst_daily	weekly	auto		yes		14	\.([0-9]{8})(_preliminary)?\.nc$	5			NCEI crawl; RDSI-comparable
 noaa_oisst_v21_s3	weekly	auto									s3-list gives size/etag
-amsr2_asi_s3125	weekly	auto		yes		7	-([0-9]{8})-	5			Bremen reprocessed in the past
+amsr2_asi_s3125	weekly	auto		yes		60	-([0-9]{8})-	5			Bremen reprocessed in the past; on 2026-12-10 to 12-13 it rewrote 2026-10-30 to 12-05 (up to 44 days back), which a 7-day recheck missed
 ausantarctic-ghrsst-mur-v2	weekly	auto									s3-list; our COGs
 pawsey_esacci_oc_cog	weekly	auto									s3-list; our COGs
 nci-gb6-bran2023	weekly	auto		no							THREDDS dry run; no HEAD until thredds is allowed (day one is rget/S3)
